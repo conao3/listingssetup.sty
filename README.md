@@ -1,4 +1,12 @@
-# listingssetup.sty
+<p align="center"><img src="docs/assets/banner.png" alt="listingssetup.sty: Default settings for the LaTeX listings package to format code blocks" width="880"></p>
+
+<p align="center"><strong>Default settings for the LaTeX listings package to format code blocks</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/listingssetup.sty" alt="License"></a> <a href="https://github.com/conao3/listingssetup.sty/stargazers"><img src="https://img.shields.io/github/stars/conao3/listingssetup.sty?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#features">Features</a> | <a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>listingssetup.sty</h1>
 
 A LaTeX package that provides sensible default configurations for the [listings](https://ctan.org/pkg/listings) package, giving you beautifully formatted code blocks out of the box.
 
