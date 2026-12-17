@@ -1,0 +1,21 @@
+\def\expectedlistingname{コード}
+\def\expectedlistlistingname{コード目次}
+\ifx\lstlistingname\expectedlistingname\else
+  \PackageError{listingssetup-test}{Unexpected listing caption}{}
+\fi
+\ifx\lstlistlistingname\expectedlistlistingname\else
+  \PackageError{listingssetup-test}{Unexpected list of listings caption}{}
+\fi
+
+% Exercise the package even when the document class does not provide the legacy \tt command.
+\let\tt\undefined
+
+\begin{document}
+\lstlistoflistings
+\begin{lstlisting}[language=Python,caption={Smoke test},label={lst:smoke}]
+# A numbered listing with a long line exercises the default frame and wrapping.
+def greet():
+    print("This intentionally long line exercises the default automatic line breaking and the left and right full-width character margins.")
+\end{lstlisting}
+See Listing~\ref{lst:smoke}.
+\end{document}

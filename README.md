@@ -34,10 +34,9 @@ Then run `texhash` if installed to the texmf tree.
 
 ## Usage
 
-Simply include the package in your document preamble:
+Include the package in your document preamble. It loads `listings` automatically; loading `listings` first also works.
 
 ```latex
-\usepackage{listings}
 \usepackage{listingssetup}
 ```
 
@@ -65,8 +64,16 @@ The package sets the following defaults:
 
 ## Requirements
 
-- LaTeX2e
-- listings package
+- LaTeX2e with a Japanese TeX engine that supports the `zw` unit, such as pLaTeX or upLaTeX.
+- The LaTeX `listings` package.
+
+## Testing
+
+Run `sh tests/check.sh` from the checkout. The smoke test runs upLaTeX with
+shell escape disabled. It compiles a numbered Python listing with Japanese captions
+and a list of listings, both with automatic dependency loading and with
+`listings` loaded explicitly. On Ubuntu, install `texlive-latex-recommended`
+and `texlive-lang-japanese` to run it.
 
 ## License
 
